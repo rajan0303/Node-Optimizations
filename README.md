@@ -47,7 +47,7 @@ Each optimization includes:
 
 ```bash
 # 1. Clone and install
-git clone <your-repo-url>
+git clone <https://github.com/rajan0303/Node-Optimizations.git>
 cd node-optimizations
 npm install
 
@@ -104,7 +104,7 @@ curl "http://localhost:3000/api/users/indexing-demo?role=user&age=25&theme=light
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone <https://github.com/rajan0303/Node-Optimizations.git>
 cd node-optimizations
 
 # Install all dependencies
@@ -767,12 +767,6 @@ We welcome contributions! Here's how you can help:
 - Fix typos or unclear explanations
 - Add examples for new features
 - Improve the learning path
-
----
-
-## 📄 License
-
-This project is licensed under the ISC License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
