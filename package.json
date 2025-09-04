@@ -1,0 +1,34 @@
+{
+  "name": "optimizations",
+  "version": "1.0.0",
+  "description": "Project with core optimizations techniques that are implemented in real world projects.",
+  "main": "index.js",
+  "type": "module",  
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "seed": "node scripts/index.js",
+    "benchmark": "node scripts/benchmark.js"
+  },
+  "keywords": [
+    "NODE",
+    "APIS",
+    "INDEXING",
+    "API",
+    "OPTIMIZATION",
+    "CACHING"
+  ],
+  "author": "Relinns Technologies (Rajan Grover)",
+  "license": "ISC",
+  "dependencies": {
+    "@faker-js/faker": "^10.0.0",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "lru-cache": "^10.0.0",
+    "mongoose": "^8.18.0",
+    "node-cache": "^5.1.2",
+    "node-fetch": "^3.3.2"
+  }
+}
